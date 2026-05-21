@@ -1,0 +1,14 @@
+{
+  "name": "email-verifier-server",
+  "version": "1.0.0",
+  "description": "Self-hosted email deliverability checker",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "deep-email-validator": "^0.1.21",
+    "express": "^4.18.2",
+    "cors": "^2.8.5"
+  }
+}
