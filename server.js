@@ -16,7 +16,7 @@ app.get('/verify', async (req, res) => {
   try {
     const result = await validate({
       email,
-      sender: 'verify@yourdomain.com',     // optional: use a real domain you own
+      sender: 'https://email-verifier-54x9.onrender.com',     // optional: use a real domain you own
       validateRegex: true,
       validateMx: true,
       validateTypo: true,
